@@ -1,3 +1,16 @@
+# PSA: How to Fix Gradle Builds (Feb 2021) — Repository Archive
+
+Historical archive preserving `PSA-how-to-fix-gradle-builds-feb-2021` from its original repository.
+
+> **Note:** The default `main` branch contains a clean single-commit snapshot of **`fork-base`**. The original commit history is preserved unaltered in the branch listed below.
+
+---
+
+## Repository Timeline
+
+* **Base — [`fork-base`](../../tree/fork-base)** · *Original Source (`1440-2b2t` — Current `main`)*
+  Complete original repository with its full commit history, mirrored as the clean snapshot on `main`.
+
 # PSA: Fixing gradle builds post 1/29/21
 After around the 29-30th of January spongepowered, the maker of mixins used in minecraft forge clients and mods made some changes to their side that breaks building of all forge mods. Fortunately it is only a minor change an can be fixed in seconds.
 
